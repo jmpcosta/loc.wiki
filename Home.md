@@ -11,7 +11,7 @@ The project concept is completed and is now in the implementation phase.
 All platforms with a C++17 compiler.
 
 # What it provides?
-The project deliverable is an executable binary which when executed with a directory or a file parameter, provides statistics about the discovered code.
+The project deliverable is an executable binary which, when executed with a directory or a file parameter, provides statistics about the discovered code.
 
 # How to build it in Linux?
 
@@ -30,11 +30,11 @@ After cloning the GIT repository to a local directory (let's use `$HOME/reposito
 
 The resulting executable (`loc`) is placed in the Release directory. 
 
-# API documentation
-The API documentation is still under development and will be placed under the project **docs** folder.
+# Documentation
+The documentation is still under development and will be placed under the project **docs** folder.
 
 # Supported baselines
-The project requires C++17 compatible compiler.
+The project requires a C++17 compatible compiler.
 
 # Tested build tools
 

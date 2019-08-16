@@ -1,8 +1,8 @@
 # What is the project?
-The Lines of Code project is an open source project written in C++ to provide insights into programming languages.
+The Lines of Code project is an open source project written in C++ to provide insights into code written in the project supported programming languages (currently, C, C++, Java, Bash, Bourne Shell, C Shell).
 
 # What is it for?
-The platform independent code will provide, in a first step, the number of lines of code for per file, per programming language and the total number of lines of code of a project or file.
+The platform independent code will provide, in a first step, the number of lines of code per file, per programming language and the total number of lines of code of a project or file.
 
 # Current status
 The project concept is completed and is now in the implementation phase.
@@ -10,7 +10,7 @@ The project concept is completed and is now in the implementation phase.
 # Supported platforms
 All platforms with a C++17 compiler.
 
-# What OSAPI provides?
+# What it provides?
 The project deliverable is an executable binary.
 
 # How to build it in Linux?

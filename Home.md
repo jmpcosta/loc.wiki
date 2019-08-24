@@ -31,7 +31,7 @@ After cloning the GIT repository to a local directory (let's use `$HOME/reposito
 The resulting executable (`loc`) is placed in the Release directory. 
 
 # Documentation
-The documentation is still under development and will be placed under the project **docs** folder.
+The documentation is still under development and can be found at https://jmpcosta.github.io/loc/index.html.
 
 # Supported baselines
 The project requires a C++17 compatible compiler.

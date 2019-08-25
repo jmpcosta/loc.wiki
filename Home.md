@@ -1,8 +1,24 @@
 # What is the project?
-The Lines of Code project is an open source project written in C++ to provide insights into code written in the project supported programming languages (currently, C, C++, Java, Bash, Bourne Shell, C Shell).
+The Lines of Code project is an open source project written in C++ to provide insights into code written in the project supported programming languages (see bellow for the list of supported languages).
+The application can generate reports in several formats either to standard output or to a file.
 
 # What is it for?
 The platform independent code will provide, in a first step, statistics for the number of lines of code per file, per programming language and the total number of lines of code of a project or file.
+
+# Supported programming languages
+Currently, the following languages are supported:
+- C / C++
+- C#
+- Java
+- Bash, Bourne and C Shell
+- JavaScript
+- XML
+- BATCH and Powershell
+
+# Report generation
+The application can generate reports in the following formats:
+- Text
+- CSV
 
 # Current status
 The project concept is completed and is now in the implementation phase.
@@ -11,7 +27,7 @@ The project concept is completed and is now in the implementation phase.
 All platforms with a C++17 compiler.
 
 # What it provides?
-The project deliverable is an executable binary which, when executed with a directory or a file parameter, provides statistics about the discovered code.
+The project deliverable is an executable binary which, when executed with a directory or a file parameter, provides statistics about the discovered code. Executing the application without command line parameters will provide the available options.
 
 # How to build it in Linux?
 

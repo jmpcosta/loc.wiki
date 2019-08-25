@@ -19,6 +19,7 @@ Currently, the following languages are supported:
 The application can generate reports in the following formats:
 - Text
 - CSV
+- XML
 
 # Current status
 The project concept is completed and is now in the implementation phase.

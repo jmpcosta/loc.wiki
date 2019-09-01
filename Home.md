@@ -12,8 +12,14 @@ Currently, the following languages are supported:
 - Java
 - Bash, Bourne and C Shell
 - JavaScript
-- XML
+- XML, HTML
 - BATCH and Powershell
+- GO
+- SWIFT
+- Perl
+- Python
+- AWK
+- PHP
 
 # Report generation
 The application can generate reports in the following formats:

@@ -20,6 +20,7 @@ Currently, the following languages are supported:
 - Python
 - AWK
 - PHP
+- Rust
 
 # Report generation
 The application can generate reports in the following formats:

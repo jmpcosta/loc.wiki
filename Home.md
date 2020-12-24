@@ -7,40 +7,66 @@ The platform independent code will provide, in a first step, statistics for the 
 
 # Supported programming languages
 Currently, the following languages are supported:
-- C / C++ / C# / Dlang
-- Java
-- Bash, Bourne and C Shell
-- JavaScript
-- XML, HTML, SGML
-- BATCH and Powershell
-- GO
-- SWIFT and Objective-C
-- Perl
-- Python
+- ADA
+- Algol
+- Assembler
 - AWK
-- PHP
-- Rust
-- Dart
+
 - BASIC
-- Ruby
+- Bash
+- Batch (DOS)
+- Beta
+- Bourne
+- C / C++ / C# 
+- C Shell
+- Closure
+- Crystal
+- D
+- Dart
+- Eiffel
+- Elena
+- F#
 - Fortran
 - Forth
+- GO
+- Haskell
+- Haxe
+- HTML
+- IDL (OMG)
+- Jade
+- Java
+- JavaScript
+- Julia
+- Kotlin
 - Lisp
-- Scheme
 - Logo
+- Lua
+- Make (file)
+- ML
+- Modula
+- Nim
+- Objective-C
+- OCAML
+- ODIN
+- Pascal
+- Perl
+- PHP
+- Powershell
 - Prolog
-- Algol
+- Python
+- Ruby
+- Rust
+- Scala
+- Scheme
+- SGML
 - Simula
 - Smalltalk
-- Beta
+- SWIFT
+- Tcl
+- Vala
+- XML
 - YAML
-- Eiffel
-- Pascal
-- ADA
-- OMG IDL
-- Scala
-- Kotlin
-- F#
+- Zig
 
 # Report generation
 The application can generate reports in the following formats:
